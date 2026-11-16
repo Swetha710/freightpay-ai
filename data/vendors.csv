@@ -1,0 +1,4 @@
+id,name,aliases,status,currency,category,created_at
+V-001,NorthStar Freight LLC,"['NorthStar Freight', 'North Star Freight LLC']",APPROVED,USD,CARRIER,2026-11-14T09:40:07.205916+00:00
+V-002,BlueRiver Transport Inc,['BlueRiver Transport'],APPROVED,USD,CARRIER,2026-11-14T09:40:07.205916+00:00
+V-003,IronGate Fleet Services,[],SUSPENDED,USD,MAINTENANCE,2026-11-14T09:40:07.207667+00:00

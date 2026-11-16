@@ -1,0 +1,3 @@
+id,document_id,canonical_key,original_invoice_id,entity,vendor_id,number,normalized_number,date,po_id,currency,subtotal_minor,tax_minor,total_minor,original_extraction,effective_data,corrections,decision,lifecycle,created_at,updated_at
+seed-approved-014,,US-LOGISTICS|V-001|INV-2026-ARCHIVE-014,,US-LOGISTICS,V-001,INV-2026-ARCHIVE-014,INV-2026-ARCHIVE-014,2026-11-01,PO-1099,USD,200000,0,200000,,,{},READY_FOR_APPROVAL,APPROVED,2026-11-14T09:40:07.238656+00:00,2026-11-14T09:40:07.238656+00:00
+seed-partial-002,,US-LOGISTICS|V-001|INV-2026-002-A,,US-LOGISTICS,V-001,INV-2026-002-A,INV-2026-002-A,2026-11-01,PO-1002,USD,600000,0,600000,,,{},READY_FOR_APPROVAL,APPROVED,2026-11-14T09:40:07.253633+00:00,2026-11-14T09:40:07.253633+00:00

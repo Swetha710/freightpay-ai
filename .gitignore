@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+!**/.env.example
+.venv/
+node_modules/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.vercel/
+*.pyc
+storage/
+frontend/dist/
+frontend/*.tsbuildinfo
+coverage/
+frontend/test-results/
+frontend/playwright-report/

@@ -1,0 +1,29 @@
+services:
+  freightpay:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    ports:
+      - "8000:8000"
+    env_file: .env
+    environment:
+      DATABASE_URL: sqlite:////app/storage/freightpay.db
+      STORAGE_DIR: /app/storage
+    volumes:
+      - freightpay-storage:/app/storage
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health')"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+  frontend:
+    profiles: ["separate-ui"]
+    build: ./frontend
+    ports:
+      - "8080:80"
+    depends_on:
+      freightpay:
+        condition: service_healthy
+volumes:
+  freightpay-storage:

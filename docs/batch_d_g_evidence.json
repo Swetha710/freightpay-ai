@@ -1,0 +1,505 @@
+{
+  "database": "storage/freightpay.db",
+  "captured_for": "Batch D and G investigation",
+  "invoices": [
+    {
+      "id": "33906cee3a9a49b5aab0d59d57594ca3",
+      "filename": "happy-path.pdf",
+      "sha256": "ffb022983b013887ff44bc4b36afacc190a2fa04b95cbe0f87aaef2fd268d5e9",
+      "entity": "US-LOGISTICS",
+      "vendor_id": "V-001",
+      "number": "INV-2026-001",
+      "normalized_number": "INV-2026-001",
+      "canonical_key": "US-LOGISTICS|V-001|INV-2026-001",
+      "original_invoice_id": null,
+      "total_minor": 500000,
+      "po_id": "PO-1001",
+      "lifecycle": "PROCESSED",
+      "decision": "READY_FOR_APPROVAL",
+      "original_extraction": {
+        "vendor_name": "NorthStar Freight LLC",
+        "vendor_address": "410 Logistics Way, Columbus, OH 43215",
+        "invoice_number": "INV-2026-001",
+        "invoice_date": "2026-11-10",
+        "due_date": "2026-12-10",
+        "po_number": "PO-1001",
+        "currency": "USD",
+        "shipment_reference": "SHP-202600",
+        "invoice_type": "FINAL",
+        "lines": [
+          {
+            "description": "Base freight",
+            "category": "BASE_FREIGHT",
+            "quantity": null,
+            "unit_price": null,
+            "amount": "4000.00",
+            "source_page": 1,
+            "source_text": "Base freight 4,000.00"
+          },
+          {
+            "description": "Fuel surcharge",
+            "category": "FUEL_SURCHARGE",
+            "quantity": null,
+            "unit_price": null,
+            "amount": "700.00",
+            "source_page": 1,
+            "source_text": "Fuel surcharge 700.00"
+          },
+          {
+            "description": "Detention",
+            "category": "DETENTION",
+            "quantity": null,
+            "unit_price": null,
+            "amount": "300.00",
+            "source_page": 1,
+            "source_text": "Detention 300.00"
+          }
+        ],
+        "subtotal": "5000.00",
+        "tax": "0.00",
+        "total": "5000.00",
+        "payment_terms": "Net 30",
+        "evidence": {
+          "vendor_name": "NorthStar Freight LLC",
+          "invoice_number": "INV-2026-001",
+          "po_number": "PO-1001",
+          "total": "5,000.00",
+          "invoice_date": "2026-11-10"
+        },
+        "warnings": []
+      }
+    },
+    {
+      "id": "ecb57625a1dc49eba657e16eb151aa88",
+      "filename": "01-07-valid-partial.pdf",
+      "sha256": "86b82f000497a2560a90a68a062852061f341dc638bd708dd66d0fae5f6b8e3f",
+      "entity": "US-LOGISTICS",
+      "vendor_id": "V-001",
+      "number": "QA-2026-07",
+      "normalized_number": "QA-2026-07",
+      "canonical_key": "US-LOGISTICS|V-001|QA-2026-07",
+      "original_invoice_id": null,
+      "total_minor": 200000,
+      "po_id": "PO-1002",
+      "lifecycle": "PROCESSED",
+      "decision": "READY_FOR_APPROVAL",
+      "original_extraction": {
+        "vendor_name": "NorthStar Freight LLC",
+        "vendor_address": "410 Logistics Way, Columbus, OH 43215",
+        "invoice_number": "QA-2026-07",
+        "invoice_date": "2026-11-10",
+        "due_date": "2026-12-10",
+        "po_number": "PO-1002",
+        "currency": "USD",
+        "shipment_reference": "QA-SHP-07",
+        "invoice_type": "PARTIAL",
+        "lines": [
+          {
+            "description": "Base freight",
+            "category": "BASE_FREIGHT",
+            "quantity": null,
+            "unit_price": null,
+            "amount": "2000.00",
+            "source_page": 1,
+            "source_text": "Base freight 2,000.00"
+          }
+        ],
+        "subtotal": "2000.00",
+        "tax": "0.00",
+        "total": "2000.00",
+        "payment_terms": "Net 30",
+        "evidence": {
+          "vendor_name": "NorthStar Freight LLC",
+          "invoice_number": "QA-2026-07",
+          "po_number": "PO-1002",
+          "total": "2,000.00",
+          "invoice_date": "2026-11-10"
+        },
+        "warnings": []
+      }
+    },
+    {
+      "id": "90fdafc0b1c242a0b6290d3dc1f8ed8e",
+      "filename": "02-08-second-partial.pdf",
+      "sha256": "f085aa907e8f2188682da73cfec127cf14a307cd63c398a4ebcb911643bf2ca9",
+      "entity": "US-LOGISTICS",
+      "vendor_id": "V-001",
+      "number": "QA-2026-08",
+      "normalized_number": "QA-2026-08",
+      "canonical_key": "US-LOGISTICS|V-001|QA-2026-08",
+      "original_invoice_id": null,
+      "total_minor": 250000,
+      "po_id": "PO-1002",
+      "lifecycle": "PROCESSED",
+      "decision": "READY_FOR_APPROVAL",
+      "original_extraction": {
+        "vendor_name": "NorthStar Freight LLC",
+        "vendor_address": "410 Logistics Way, Columbus, OH 43215",
+        "invoice_number": "QA-2026-08",
+        "invoice_date": "2026-11-10",
+        "due_date": "2026-12-10",
+        "po_number": "PO-1002",
+        "currency": "USD",
+        "shipment_reference": "QA-SHP-08",
+        "invoice_type": "PARTIAL",
+        "lines": [
+          {
+            "description": "Base freight",
+            "category": "BASE_FREIGHT",
+            "quantity": null,
+            "unit_price": null,
+            "amount": "2500.00",
+            "source_page": 1,
+            "source_text": "Base freight 2,500.00"
+          }
+        ],
+        "subtotal": "2500.00",
+        "tax": "0.00",
+        "total": "2500.00",
+        "payment_terms": "Net 30",
+        "evidence": {
+          "vendor_name": "NorthStar Freight LLC",
+          "invoice_number": "QA-2026-08",
+          "po_number": "PO-1002",
+          "total": "2,500.00",
+          "invoice_date": "2026-11-10"
+        },
+        "warnings": []
+      }
+    },
+    {
+      "id": "bf644d5b72244eb3adbb2aca48de3a43",
+      "filename": "02-happy-path.pdf",
+      "sha256": "3b60bc493369dff900b1bce5bc291d07d51436cda82021855ebc1a9ecd212f20",
+      "entity": "US-LOGISTICS",
+      "vendor_id": "V-001",
+      "number": "INV-2026-001",
+      "normalized_number": "INV-2026-001",
+      "canonical_key": null,
+      "original_invoice_id": "33906cee3a9a49b5aab0d59d57594ca3",
+      "total_minor": 500000,
+      "po_id": null,
+      "lifecycle": "LINKED",
+      "decision": null,
+      "original_extraction": {
+        "vendor_name": "NorthStar Freight LLC",
+        "vendor_address": "410 Logistics Way, Columbus, OH 43215",
+        "invoice_number": "INV-2026-001",
+        "invoice_date": "2026-11-10",
+        "due_date": "2026-12-10",
+        "po_number": "PO-1001",
+        "currency": "USD",
+        "shipment_reference": "SHP-202600",
+        "invoice_type": "FINAL",
+        "lines": [
+          {
+            "description": "Base freight",
+            "category": "BASE_FREIGHT",
+            "quantity": null,
+            "unit_price": null,
+            "amount": "4000.00",
+            "source_page": 1,
+            "source_text": "Base freight 4,000.00"
+          },
+          {
+            "description": "Fuel surcharge",
+            "category": "FUEL_SURCHARGE",
+            "quantity": null,
+            "unit_price": null,
+            "amount": "700.00",
+            "source_page": 1,
+            "source_text": "Fuel surcharge 700.00"
+          },
+          {
+            "description": "Detention",
+            "category": "DETENTION",
+            "quantity": null,
+            "unit_price": null,
+            "amount": "300.00",
+            "source_page": 1,
+            "source_text": "Detention 300.00"
+          }
+        ],
+        "subtotal": "5000.00",
+        "tax": "0.00",
+        "total": "5000.00",
+        "payment_terms": "Net 30",
+        "evidence": {
+          "vendor_name": "NorthStar Freight LLC",
+          "invoice_number": "INV-2026-001",
+          "po_number": "PO-1001",
+          "total": "5,000.00",
+          "invoice_date": "2026-11-10"
+        },
+        "warnings": []
+      }
+    }
+  ],
+  "runs": [
+    {
+      "id": "c53ccbda655547ed8978f08aab8a977e",
+      "invoice_id": "33906cee3a9a49b5aab0d59d57594ca3",
+      "document_id": "2a4a211d25234e2cad1e1c6cb71ab505",
+      "status": "COMPLETED",
+      "decision": "READY_FOR_APPROVAL",
+      "remaining_minor": 500000,
+      "extraction_metadata": {
+        "provider": "google-gemini",
+        "model": "gemini-3.1-flash-lite",
+        "duration_ms": 5529,
+        "usage": {
+          "prompt_tokens": 486,
+          "completion_tokens": 557,
+          "total_tokens": 1043
+        },
+        "provider_usage": {
+          "candidates_token_count": 557,
+          "prompt_token_count": 486,
+          "prompt_tokens_details": [
+            {
+              "modality": "TEXT",
+              "token_count": 486
+            }
+          ],
+          "total_token_count": 1043
+        },
+        "method": "text"
+      }
+    },
+    {
+      "id": "f363ffd3246d47d7b2c2f400ef12578a",
+      "invoice_id": "ecb57625a1dc49eba657e16eb151aa88",
+      "document_id": "5d4df25e98e645f48df1e50733f4c2d9",
+      "status": "COMPLETED",
+      "decision": "READY_FOR_APPROVAL",
+      "remaining_minor": 400000,
+      "extraction_metadata": {
+        "provider": "google-gemini",
+        "model": "gemini-3.1-flash-lite",
+        "duration_ms": 33441,
+        "usage": {
+          "prompt_tokens": 460,
+          "completion_tokens": 391,
+          "total_tokens": 851
+        },
+        "provider_usage": {
+          "candidates_token_count": 391,
+          "prompt_token_count": 460,
+          "prompt_tokens_details": [
+            {
+              "modality": "TEXT",
+              "token_count": 460
+            }
+          ],
+          "total_token_count": 851
+        },
+        "method": "text"
+      }
+    },
+    {
+      "id": "66ed6e0606454a47b7c3d790f2602cc1",
+      "invoice_id": "90fdafc0b1c242a0b6290d3dc1f8ed8e",
+      "document_id": "872e0733d0f4440a90f4846dbd48f16e",
+      "status": "COMPLETED",
+      "decision": "READY_FOR_APPROVAL",
+      "remaining_minor": 400000,
+      "extraction_metadata": {
+        "provider": "google-gemini",
+        "model": "gemini-3.1-flash-lite",
+        "duration_ms": 1794,
+        "usage": {
+          "prompt_tokens": 460,
+          "completion_tokens": 391,
+          "total_tokens": 851
+        },
+        "provider_usage": {
+          "candidates_token_count": 391,
+          "prompt_token_count": 460,
+          "prompt_tokens_details": [
+            {
+              "modality": "TEXT",
+              "token_count": 460
+            }
+          ],
+          "total_token_count": 851
+        },
+        "method": "text"
+      }
+    },
+    {
+      "id": "151b1bcf5f6e4f03ae977f12bb88b91f",
+      "invoice_id": "33906cee3a9a49b5aab0d59d57594ca3",
+      "document_id": "63a8bbf9afdb4c94a5e83117f7dd2219",
+      "status": "COMPLETED",
+      "decision": "READY_FOR_APPROVAL",
+      "remaining_minor": 500000,
+      "extraction_metadata": {
+        "provider": "google-gemini",
+        "model": "gemini-3.1-flash-lite",
+        "duration_ms": 12107,
+        "usage": {
+          "prompt_tokens": 486,
+          "completion_tokens": 557,
+          "total_tokens": 1043
+        },
+        "provider_usage": {
+          "candidates_token_count": 557,
+          "prompt_token_count": 486,
+          "prompt_tokens_details": [
+            {
+              "modality": "TEXT",
+              "token_count": 486
+            }
+          ],
+          "total_token_count": 1043
+        },
+        "method": "text",
+        "linked_existing_invoice": "33906cee3a9a49b5aab0d59d57594ca3"
+      }
+    }
+  ],
+  "allocations": [
+    {
+      "id": "20c4e5ecbd404eb3b484c053dfd8ad00",
+      "invoice_id": "seed-approved-014",
+      "po_id": "PO-1099",
+      "amount_minor": 200000,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "0a94b5e208324855a644645aefaf020b",
+      "invoice_id": "seed-partial-002",
+      "po_id": "PO-1002",
+      "amount_minor": 600000,
+      "status": "ACTIVE"
+    }
+  ],
+  "audits": [
+    {
+      "invoice_id": "33906cee3a9a49b5aab0d59d57594ca3",
+      "action": "DOCUMENT_SUBMISSION_LINKED",
+      "value": {
+        "document_id": "f50f99fb8a5b4be48983ac8d7065a34a",
+        "sha256": "ffb022983b013887ff44bc4b36afacc190a2fa04b95cbe0f87aaef2fd268d5e9",
+        "run_id": "c53ccbda655547ed8978f08aab8a977e"
+      }
+    },
+    {
+      "invoice_id": "33906cee3a9a49b5aab0d59d57594ca3",
+      "action": "DOCUMENT_SUBMISSION_LINKED",
+      "value": {
+        "document_id": "392533228cca447cb249d7a4d1ace615",
+        "sha256": "ffb022983b013887ff44bc4b36afacc190a2fa04b95cbe0f87aaef2fd268d5e9",
+        "run_id": "c53ccbda655547ed8978f08aab8a977e"
+      }
+    },
+    {
+      "invoice_id": "33906cee3a9a49b5aab0d59d57594ca3",
+      "action": "DOCUMENT_SUBMISSION_LINKED",
+      "value": {
+        "document_id": "1f7018a1da4f441eaa6bacda729fa6fe",
+        "sha256": "ffb022983b013887ff44bc4b36afacc190a2fa04b95cbe0f87aaef2fd268d5e9",
+        "run_id": "c53ccbda655547ed8978f08aab8a977e"
+      }
+    },
+    {
+      "invoice_id": "33906cee3a9a49b5aab0d59d57594ca3",
+      "action": "DOCUMENT_SUBMISSION_LINKED",
+      "value": {
+        "document_id": "2f5845a9c7a44d6e986208b41af134eb",
+        "sha256": "ffb022983b013887ff44bc4b36afacc190a2fa04b95cbe0f87aaef2fd268d5e9",
+        "run_id": "c53ccbda655547ed8978f08aab8a977e"
+      }
+    },
+    {
+      "invoice_id": "33906cee3a9a49b5aab0d59d57594ca3",
+      "action": "DOCUMENT_SUBMISSION_LINKED",
+      "value": {
+        "document_id": "329d7cbb584d4012a8e9f2f581925edc",
+        "sha256": "ffb022983b013887ff44bc4b36afacc190a2fa04b95cbe0f87aaef2fd268d5e9",
+        "run_id": "c53ccbda655547ed8978f08aab8a977e"
+      }
+    },
+    {
+      "invoice_id": "33906cee3a9a49b5aab0d59d57594ca3",
+      "action": "BUSINESS_SUBMISSION_LINKED",
+      "value": {
+        "submission_invoice_id": "bf644d5b72244eb3adbb2aca48de3a43",
+        "document_id": "63a8bbf9afdb4c94a5e83117f7dd2219",
+        "previous_status": "PROCESSED"
+      }
+    },
+    {
+      "invoice_id": "90fdafc0b1c242a0b6290d3dc1f8ed8e",
+      "action": "DOCUMENT_SUBMISSION_LINKED",
+      "value": {
+        "document_id": "48b966c36f494924b37b04b4a18bf18e",
+        "sha256": "f085aa907e8f2188682da73cfec127cf14a307cd63c398a4ebcb911643bf2ca9",
+        "run_id": "66ed6e0606454a47b7c3d790f2602cc1"
+      }
+    },
+    {
+      "invoice_id": "90fdafc0b1c242a0b6290d3dc1f8ed8e",
+      "action": "DOCUMENT_SUBMISSION_LINKED",
+      "value": {
+        "document_id": "5b61536da39b4fbc8a642b0597ef9042",
+        "sha256": "f085aa907e8f2188682da73cfec127cf14a307cd63c398a4ebcb911643bf2ca9",
+        "run_id": "66ed6e0606454a47b7c3d790f2602cc1"
+      }
+    },
+    {
+      "invoice_id": "ecb57625a1dc49eba657e16eb151aa88",
+      "action": "DOCUMENT_SUBMISSION_LINKED",
+      "value": {
+        "document_id": "83c7ed89072c4f0a9c0e47ca4d7eb265",
+        "sha256": "86b82f000497a2560a90a68a062852061f341dc638bd708dd66d0fae5f6b8e3f",
+        "run_id": "f363ffd3246d47d7b2c2f400ef12578a"
+      }
+    }
+  ],
+  "invoice_table_sql": "CREATE TABLE invoices (\n\tid VARCHAR NOT NULL, \n\tdocument_id VARCHAR, \n\tcanonical_key VARCHAR, \n\toriginal_invoice_id VARCHAR, \n\tentity VARCHAR NOT NULL, \n\tvendor_id VARCHAR, \n\tnumber VARCHAR, \n\tnormalized_number VARCHAR, \n\tdate VARCHAR, \n\tpo_id VARCHAR, \n\tcurrency VARCHAR, \n\tsubtotal_minor INTEGER, \n\ttax_minor INTEGER, \n\ttotal_minor INTEGER, \n\toriginal_extraction JSON, \n\teffective_data JSON, \n\tcorrections JSON NOT NULL, \n\tdecision VARCHAR, \n\tlifecycle VARCHAR NOT NULL, \n\tcreated_at VARCHAR NOT NULL, \n\tupdated_at VARCHAR NOT NULL, \n\tPRIMARY KEY (id), \n\tFOREIGN KEY(document_id) REFERENCES documents (id), \n\tUNIQUE (canonical_key), \n\tFOREIGN KEY(original_invoice_id) REFERENCES invoices (id), \n\tFOREIGN KEY(vendor_id) REFERENCES vendors (id), \n\tFOREIGN KEY(po_id) REFERENCES purchase_orders (id)\n)",
+  "invoice_indexes": [
+    [
+      0,
+      "ix_invoices_decision_lifecycle",
+      0,
+      "c",
+      0
+    ],
+    [
+      1,
+      "ix_invoices_amount",
+      0,
+      "c",
+      0
+    ],
+    [
+      2,
+      "ix_invoices_created_amount",
+      0,
+      "c",
+      0
+    ],
+    [
+      3,
+      "ix_invoices_normalized_number",
+      0,
+      "c",
+      0
+    ],
+    [
+      4,
+      "sqlite_autoindex_invoices_2",
+      1,
+      "u",
+      0
+    ],
+    [
+      5,
+      "sqlite_autoindex_invoices_1",
+      1,
+      "pk",
+      0
+    ]
+  ]
+}
