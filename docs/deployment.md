@@ -28,3 +28,7 @@ Platforms with ephemeral filesystems are unsuitable for SQLite/documents. Postgr
 Back up database and documents consistently; SQLite WAL mode means copying only a live `.db` without a backup/checkpoint strategy is insufficient. Startup marks interrupted jobs FAILED; retry them in Workflow history. A healthy process does not prove Google Gemini credentials/model access; run the optional smoke script. Keep test databases separate from demo data. Policies are append-only and original extraction is retained, but the SQLite file is not a tamper-proof compliance archive.
 
 Before production add SSO/RBAC, tenant isolation, encryption, object storage, durable work queues, PostgreSQL row locks/atomic updates, migrations, retention, structured metrics/alerts, ERP idempotency and three-way matching. Restrict demo access with the shared token or the hosting platform. This is not enterprise-grade access control.
+
+## Vercel frontend and Railway backend
+
+A working split deployment is documented in [live deployment](live_deployment.md). The Vercel project uses root directory `frontend` and the public VITE_API_BASE_URL setting. The existing Python backend runs as one container on Railway with a persistent volume, exact CORS origin and server-only Gemini/access secrets. Local databases and uploaded documents are excluded from both source uploads. The current backend uses limited free trial credit; it is not perpetual free hosting. Deployments were performed through CLIs, not automatic Git triggers.

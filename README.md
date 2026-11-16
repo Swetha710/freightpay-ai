@@ -185,3 +185,7 @@ Reproduced the reported scenarios before changing production code. Current PO ap
 See [actual database/extraction evidence, before-and-after results and exact manual D/G steps](docs/batch_d_g_investigation.md). The source PDFs used for repeatable checks are preserved unchanged under `data/regression_invoices`.
 
 Final Batch D/G verification: **137 backend tests and 11 browser tests passed**, plus build/typecheck/lint and Python static checks. Main database allocations were preserved. Restart the backend and refresh the UI before manual testing; the current database already has canonical uniqueness, so no reset is required.
+
+## Live demo deployment
+
+The frontend is deployed at **https://freightpay-ai.vercel.app**, connected to the persistent backend at **https://freightpay-backend-production.up.railway.app**. Enter the operator's workspace access token from the ignored local `storage/deployment-access.txt` file. The backend uses free Railway trial credit, which has quota and expiry limits; no paid subscription was enabled. See [deployment configuration, live verification, access and update instructions](docs/live_deployment.md).

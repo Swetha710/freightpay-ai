@@ -112,3 +112,9 @@ Actual records and schema captured in docs/batch_d_g_evidence.json. Current D co
 Implemented amount-specific 409 errors, persisted rejection verdict/audit and required revalidation; visible Linked rows and separate summary counts; normalized legacy-root fallback, independent final approval duplicate safeguard and actual-schema uniqueness verification/migration. Existing dataset, human approval, failed retries, revisions and financial controls preserved. No live Gemini calls.
 
 Before: new backend reproduction group 6 passed / 2 failed; two new browser reproductions failed. After: full backend 137 passed, full browser 11 passed; frontend build/typecheck/lint and Ruff passed. Full findings, files and exact existing-PDF manual steps: docs/batch_d_g_investigation.md. Restart backend to load changes; no reset required for the current database.
+
+## 2026-11-16: Live frontend and backend deployed
+
+Frontend https://freightpay-ai.vercel.app on Vercel Hobby; backend https://freightpay-backend-production.up.railway.app on Railway trial credits, no paid subscription. Attached 500 MB persistent volume, single worker, exact CORS origin, protected API, hosted reset disabled. User explicitly approved transferring the existing billing-disabled Gemini key to the backend secret store and generating a demo access token. Token remains only in ignored storage/deployment-access.txt; no secrets committed or built into frontend code.
+
+Verified actual public frontend, authenticated API/CORS, two real Gemini text/scanned batch results, browser dashboard/review/PDF/mobile behavior, and completed runs/PDF persistence after a real backend restart. No invoices approved or allocated during verification. Two synthetic sample runs remain for review. See docs/live_deployment.md for infrastructure settings, free-trial limits and manual redeployment instructions. Initial deployments use CLIs; GitHub private-app integration is not yet connected for automatic deployments.

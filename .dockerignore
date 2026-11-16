@@ -1,6 +1,11 @@
 .git
 .venv
 .env
+.env.*
+**/.env
+**/.env.*
+.vercel
+**/.vercel
 storage
 **/node_modules
 **/__pycache__
