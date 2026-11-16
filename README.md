@@ -188,4 +188,4 @@ Final Batch D/G verification: **137 backend tests and 11 browser tests passed**,
 
 ## Live demo deployment
 
-The frontend is deployed at **https://freightpay-ai.vercel.app**, connected to the persistent backend at **https://freightpay-backend-production.up.railway.app**. Enter the operator's workspace access token from the ignored local `storage/deployment-access.txt` file. The backend uses free Railway trial credit, which has quota and expiry limits; no paid subscription was enabled. See [deployment configuration, live verification, access and update instructions](docs/live_deployment.md).
+The frontend is deployed at **https://freightpay-ai.vercel.app**, connected to the persistent backend at **https://freightpay-backend-production.up.railway.app**. The hosted interview demo opens directly without a login or access token; Gemini credentials remain server-side and database reset is disabled. The backend uses free Railway trial credit, which has quota and expiry limits; no paid subscription was enabled. See [deployment configuration, live verification, access and update instructions](docs/live_deployment.md).

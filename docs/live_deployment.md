@@ -1,4 +1,4 @@
-﻿# Live deployment
+# Live deployment
 
 Deployed and verified on 2026-11-16.
 
@@ -9,19 +9,19 @@ Deployed and verified on 2026-11-16.
 
 ## Access
 
-The production page is publicly reachable and asks for a workspace access token. The operator's generated token is stored only in the local ignored file `storage/deployment-access.txt`; copy it into the login form. It is not committed, included in a deployment archive, or built into JavaScript. If it is lost, rotate ACCESS_TOKEN in the Railway service and use the replacement. GEMINI_API_KEY is a backend secret only, set with the user's explicit approval. The configured Google project has paid billing disabled.
+The hosted interview demo now opens directly without a login or access token, as requested by the owner. ACCESS_TOKEN is unset on the Railway backend. Anyone with the URL can use the synthetic demo and consume its free Gemini/backend quota. GEMINI_API_KEY remains a server-only secret, set with the owner's explicit approval; the Google project has paid billing disabled. Database reset remains disabled. To restore protection later, set a strong ACCESS_TOKEN on Railway and redeploy the existing backend image; the frontend detects the protected health setting automatically.
 
-This remains a synthetic demo with simulated analyst/manager roles and a shared access token, not production SSO/RBAC. Demo database reset is disabled on the hosted instance.
+This remains a public synthetic demo with simulated analyst/manager roles, not production SSO/RBAC. Demo database reset is disabled on the hosted instance.
 
 ## Verified on the actual deployments
 
 - Anonymous frontend and client-side deep links return HTTP 200.
-- Backend health reports database OK, Gemini configured, access protection enabled and reset disabled.
-- Anonymous financial API requests return HTTP 401.
+- Backend health reports database OK, Gemini configured and reset disabled; the interview configuration has access protection disabled.
+- The initial protected deployment rejected anonymous financial API requests with HTTP 401. Public interview mode now allows anonymous dashboard access.
 - CORS accepts the exact production origin `https://freightpay-ai.vercel.app`.
 - The served frontend bundle points to the deployed backend, with neither the Gemini key nor the demo token present in its JavaScript.
 - A real two-document batch completed using the configured Google Gemini SDK: `happy-path.pdf` returned READY_FOR_APPROVAL and scanned `scanned-missing-po.pdf` returned NEEDS_REVIEW.
-- Headless Edge verified the login page, authenticated dashboard, invoice review, original PDF viewer, process page, deep-link routing and mobile layout without browser errors.
+- Initial headless Edge verification covered the login page, authenticated dashboard, invoice review, original PDF viewer, process page, deep links and mobile layout. The public interview configuration is also checked in a fresh browser session without a saved token.
 - After checking there were no active workflows, the backend container was restarted. Its startup log confirmed a new process mounted the volume. Both completed invoice runs and original PDFs survived. PO-1001 remained $5,000; no invoice was approved or allocated by verification.
 
 The two sample submissions remain available for review. Uploading the identical PDF again correctly links to its existing invoice. Local SQLite/documents were not uploaded or reset.
@@ -49,7 +49,7 @@ Railway project `freightpay-ai`, service `freightpay-backend`, production enviro
 - Idle sleeping enabled; restart on failure, maximum 3 retries
 - Concurrency 2; Gemini model `gemini-3.1-flash-lite`
 - Exact production CORS origin; hosted demo reset disabled
-- Secrets: GEMINI_API_KEY and ACCESS_TOKEN
+- Secret: GEMINI_API_KEY. ACCESS_TOKEN is unset for the owner-requested public interview demo.
 
 Service settings are stored directly on Railway. No deprecated railway.json/railway.toml is required. `.railwayignore`, `.vercelignore` and `.dockerignore` explicitly exclude local environment files, credentials, SQLite databases, uploaded documents, local tooling and caches.
 
